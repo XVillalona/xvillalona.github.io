@@ -5,32 +5,59 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Política de Privacidad - La Estoa</title>
     <style>
-        body { font-family: sans-serif; line-height: 1.6; padding: 20px; color: #333; max-width: 800px; margin: auto; }
-        h1, h2 { color: #2c3e50; }
-        a { color: #2980b9; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.65; padding: 24px 20px; color: #24292f; max-width: 820px; margin: auto; background: #faf8f4; }
+        h1, h2 { color: #1b2a4a; }
+        h1 { border-bottom: 2px solid #d4af37; padding-bottom: 8px; }
+        a { color: #1f5c99; }
+        ul { padding-left: 20px; }
+        .meta { color: #57606a; font-size: 0.95rem; }
     </style>
 </head>
 <body>
     <h1>Política de Privacidad de La Estoa</h1>
-    <p><strong>Última actualización:</strong> [Fecha]</p>
+    <p class="meta"><strong>Responsable / Desarrollador:</strong> XVillalona · <strong>Aplicación:</strong> La Estoa (<code>com.pianetidc.laestoa</code>)<br>
+    <strong>Última actualización:</strong> 6 de diciembre de 2026</p>
 
-    <p>En La Estoa, valoramos tu privacidad. Esta política explica cómo se maneja tu información al usar nuestra aplicación.</p>
+    <p>En <strong>La Estoa</strong> valoramos tu privacidad. Esta política explica qué datos se recopilan, cómo se utilizan y qué opciones tienes al usar nuestra aplicación móvil.</p>
 
-    <h2>1. Servicios de terceros y datos recopilados</h2>
-    <p>Nuestra aplicación utiliza servicios de terceros que pueden recopilar información utilizada para identificarte:</p>
+    <h2>1. Datos que recopilamos y servicios de terceros</h2>
+    <p>La Estoa utiliza servicios de Google para autenticación, sincronización en la nube, duelos en tiempo real y publicidad:</p>
     <ul>
-        <li><strong>Google AdMob:</strong> Se utiliza para mostrar anuncios. Puede recopilar identificadores de publicidad, dirección IP y datos del dispositivo.</li>
-        <li><strong>Firebase Authentication:</strong> Se utiliza para gestionar el inicio de sesión y la autenticación de usuarios (por ejemplo, correo electrónico o identificador único).</li>
+        <li><strong>Firebase Authentication (Google):</strong> gestiona el acceso como invitado (identificador anónimo) y, de forma opcional, la vinculación con tu cuenta de Google (nombre visible, correo electrónico e identificador único de usuario).</li>
+        <li><strong>Cloud Firestore (Google):</strong> almacena tu progreso de aprendizaje (etapas y sesiones completadas, experiencia XP, Dracmas, racha diaria, vidas, liga semanal, avatares/temas desbloqueados, estadísticas de La Arena y, si decides subirla, tu foto de perfil). Parte de esta información pública (nombre de usuario, avatar, liga y puntuación) se muestra en las tablas de clasificación.</li>
+        <li><strong>Firebase Realtime Database (Google):</strong> gestiona el emparejamiento y las partidas 1v1 en vivo dentro de La Arena (nombre visible, avatar/foto opcional, puntuación ELO, título y respuestas de la partida).</li>
+        <li><strong>Google AdMob:</strong> muestra anuncios recompensados opcionales para recuperar vidas. AdMob puede recopilar el identificador de publicidad de Android, dirección IP, datos aproximados de diagnóstico y rendimiento del anuncio.</li>
+        <li><strong>Almacenamiento local (DataStore):</strong> guarda tus preferencias de tema, sonido, recordatorios y progreso offline directamente en tu dispositivo.</li>
     </ul>
-    <p>Puedes consultar cómo Google maneja estos datos en su <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de Privacidad</a>.</p>
+    <p>Puedes consultar cómo Google trata estos datos en la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de Privacidad de Google</a> y en la información de <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">socios de Google AdMob</a>.</p>
 
-    <h2>2. Uso de la información</h2>
-    <p>No recopilamos ni vendemos datos personales sensibles. La información se utiliza únicamente para el funcionamiento de la cuenta y la visualización de anuncios conforme a las normativas de protección de datos vigentes.</p>
+    <h2>2. Permisos del dispositivo</h2>
+    <ul>
+        <li><strong>Internet:</strong> requerido para sincronizar tu cuenta en la nube, jugar en La Arena y cargar anuncios recompensados.</li>
+        <li><strong>Notificaciones (opcional):</strong> se solicita únicamente si activas los recordatorios diarios de racha; puedes desactivarlos en cualquier momento desde el perfil o los ajustes de Android.</li>
+        <li><strong>Galería o cámara (opcional):</strong> solo se utilizan cuando eliges voluntariamente establecer una foto de perfil personalizada.</li>
+    </ul>
 
-    <h2>3. Eliminación de datos y cuenta</h2>
-    <p>Si deseas eliminar tu cuenta y los datos asociados en Firebase, puedes solicitarlo escribiendo a nuestro correo de contacto.</p>
+    <h2>3. Uso de la información</h2>
+    <p>No vendemos tus datos personales. La información recopilada se utiliza exclusivamente para:</p>
+    <ul>
+        <li>Guardar y sincronizar tu avance educativo y recompensas entre sesiones.</li>
+        <li>Operar las ligas semanales y los duelos 1v1 en La Arena.</li>
+        <li>Mostrar anuncios recompensados opcionales mediante Google AdMob.</li>
+        <li>Mantener la seguridad e integridad del servicio.</li>
+    </ul>
 
-    <h2>4. Contacto</h2>
-    <p>Si tienes preguntas sobre esta Política de Privacidad, contáctanos en: <a href="mailto: xvillalona@outlook.com">xvillalona@outlook.com</a></p>
+    <h2>4. Privacidad de menores</h2>
+    <p>La Estoa está diseñada para público general y no está dirigida específicamente a menores de 13 años. No recopilamos intencionadamente datos personales de menores de 13 años. Si eres padre, madre o tutor y crees que un menor ha proporcionado información personal, contáctanos para eliminarla de inmediato.</p>
+
+    <h2 id="eliminacion">5. Eliminación de cuenta y datos</h2>
+    <p>Puedes solicitar la eliminación completa de tu cuenta y de todos los datos asociados almacenados en Firebase (autenticación, perfil en Firestore, clasificación y registros de La Arena) enviando un correo a <a href="mailto:xvillalona@outlook.com">xvillalona@outlook.com</a> con el asunto <strong>«Eliminación de cuenta - La Estoa»</strong> indicando el correo electrónico vinculado a tu cuenta (o tu nombre de usuario en la app).</p>
+    <p>Atenderemos la solicitud y eliminaremos los datos asociados en un plazo máximo de <strong>30 días naturales</strong>, salvo aquella información que deba conservarse temporalmente por obligación legal.</p>
+
+    <h2>6. Cambios en esta política</h2>
+    <p>Podemos actualizar esta Política de Privacidad para reflejar mejoras en la aplicación o requisitos legales. La fecha de la última actualización aparecerá siempre al inicio de esta página.</p>
+
+    <h2>7. Contacto</h2>
+    <p>Si tienes preguntas sobre esta Política de Privacidad o el tratamiento de tus datos, escríbenos a: <a href="mailto:xvillalona@outlook.com">xvillalona@outlook.com</a></p>
 </body>
 </html>
